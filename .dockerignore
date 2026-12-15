@@ -1,0 +1,7 @@
+node_modules
+tests
+test-results
+playwright-report
+.git
+package.json
+package-lock.json
