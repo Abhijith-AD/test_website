@@ -11,7 +11,7 @@ test('container serves the site via nginx', async ({ request }) => {
 });
 
 test('image contains only the site files', async ({ request }) => {
-  for (const path of ['/package.json', '/tests/theme.spec.js']) {
+  for (const path of ['/package.json', '/tests/landing.spec.js']) {
     expect((await request.get(path)).status(), path).toBe(404);
   }
 });
