@@ -2,9 +2,68 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Hello World</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Whisker Bites – Cat Food</title>
+  <style>
+    body { margin: 0; font-family: system-ui, sans-serif; color: #333; line-height: 1.5; }
+    header, section, footer { padding: 2rem 1rem; text-align: center; }
+    header { background: #f4a259; color: #fff; }
+    header h1 { margin: 0; font-size: 2.5rem; }
+    nav a { color: #fff; margin: 0 .75rem; }
+    .products { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; }
+    .card { border: 1px solid #ddd; border-radius: 8px; padding: 1rem; width: 220px; }
+    .price { font-weight: bold; color: #c0392b; }
+    .btn { display: inline-block; background: #5b8e7d; color: #fff; padding: .6rem 1.2rem; border-radius: 4px; text-decoration: none; }
+    footer { background: #eee; font-size: .9rem; }
+  </style>
 </head>
 <body>
-  <h1>Hello, World!</h1>
+  <header>
+    <h1>🐟 Whisker Bites</h1>
+    <p>Healthy, tasty food your cat will love.</p>
+    <nav>
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="products">
+      <h2>Our Cat Food</h2>
+      <div class="products">
+        <div class="card">
+          <h3>Salmon Crunch</h3>
+          <p>Dry kibble with real salmon. 2&nbsp;kg bag.</p>
+          <p class="price">$14.99</p>
+        </div>
+        <div class="card">
+          <h3>Chicken Pâté</h3>
+          <p>Soft wet food in gravy. Pack of 12 cans.</p>
+          <p class="price">$18.50</p>
+        </div>
+        <div class="card">
+          <h3>Kitten Starter</h3>
+          <p>Extra protein for growing kittens. 1&nbsp;kg bag.</p>
+          <p class="price">$11.99</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About Us</h2>
+      <p>We're a small family business making cat food with real meat and no artificial fillers.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Order Today</h2>
+      <p>Free delivery on orders over $30.</p>
+      <a class="btn" href="mailto:orders@whiskerbites.example">Email Us to Order</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Whisker Bites</p>
+  </footer>
 </body>
 </html>
