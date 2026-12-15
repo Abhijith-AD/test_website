@@ -2,7 +2,88 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Hello World</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap">
+  <style>
+    :root {
+      --night: #0d0221;
+      --purple: #2b0b4a;
+      --magenta: #b4206f;
+      --pink: #ff2a6d;
+      --orange: #ff8c42;
+      --sun: #ffd166;
+      --teal: #05d9e8;
+      --text: #f4f1ff;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      position: relative;
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(180deg, var(--night) 0%, var(--purple) 35%, var(--magenta) 62%, var(--pink) 78%, var(--orange) 100%);
+    }
+
+    /* Setting sun cut by horizon stripes */
+    body::before {
+      content: "";
+      position: absolute;
+      left: 50%;
+      bottom: 18vh;
+      width: min(60vw, 420px);
+      aspect-ratio: 1;
+      transform: translateX(-50%);
+      border-radius: 50%;
+      background:
+        repeating-linear-gradient(180deg, transparent 0 58%, var(--magenta) 58% 61%, transparent 61% 66%),
+        linear-gradient(180deg, var(--sun), var(--orange) 55%, var(--pink));
+      box-shadow: 0 0 80px var(--pink);
+    }
+
+    /* Skyline silhouette along the bottom */
+    body::after {
+      content: "";
+      position: absolute;
+      inset: auto 0 0 0;
+      height: 22vh;
+      background: var(--night);
+      clip-path: polygon(
+        0 100%, 0 55%, 6% 55%, 6% 30%, 11% 30%, 11% 50%, 16% 50%, 16% 15%, 19% 15%, 19% 45%,
+        26% 45%, 26% 35%, 32% 35%, 32% 60%, 40% 60%, 40% 25%, 44% 25%, 44% 5%, 46% 5%, 46% 25%,
+        50% 25%, 50% 55%, 58% 55%, 58% 30%, 64% 30%, 64% 50%, 70% 50%, 70% 20%, 75% 20%, 75% 45%,
+        82% 45%, 82% 35%, 88% 35%, 88% 58%, 94% 58%, 94% 40%, 100% 40%, 100% 100%
+      );
+      border-top: 2px solid var(--teal);
+    }
+
+    h1 {
+      position: relative;
+      z-index: 1;
+      margin: 0 1rem 20vh;
+      text-align: center;
+      font-family: "Bebas Neue", Impact, "Arial Narrow", sans-serif;
+      font-weight: 400;
+      font-size: clamp(3.5rem, 14vw, 9rem);
+      line-height: 0.9;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--text);
+      text-shadow:
+        0 0 6px var(--pink),
+        0 0 18px var(--pink),
+        0 0 40px var(--magenta),
+        4px 4px 0 var(--teal);
+    }
+  </style>
 </head>
 <body>
   <h1>Hello, World!</h1>
