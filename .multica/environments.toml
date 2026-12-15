@@ -1,0 +1,4 @@
+[environments.web]
+label = "Cat food landing page"
+start = "python3 -m http.server $MULTICA_PORT --bind 127.0.0.1"
+ttl = "24h"
