@@ -1,5 +1,22 @@
 # test_website
 
+Whisker Feast landing page, built with Vite, React and Tailwind CSS.
+
+## Develop
+
+```sh
+npm i
+npm run dev        # http://localhost:5173
+```
+
+## Build and test
+
+```sh
+npm run build      # outputs dist/
+npx playwright install chromium   # first time only
+npm test           # builds, serves dist/ on :8607 and runs Playwright
+```
+
 ## Run with Docker
 
 ```sh
